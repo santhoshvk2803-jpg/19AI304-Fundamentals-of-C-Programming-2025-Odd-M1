@@ -26,7 +26,25 @@ To build a C program that prints integer, float,character, and string literals o
 ### Step 4: 
    Stop
 # Program:
+#include <stdio.h>
+
+int main()
+{
+    int a = 100;
+    float b = 25.5;
+    char c = 'A';
+    char str[] = "Hello World";
+
+    printf("Integer literal: %d\n", a);
+    printf("Float literal: %f\n", b);
+    printf("Character literal: %c\n", c);
+    printf("String literal: %s\n", str);
+
+    return 0;
+}
 # Output:
+<img width="740" height="238" alt="Screenshot 2026-12-19 102652" src="https://github.com/user-attachments/assets/090d5232-d681-493f-a01b-1cb479140aa0" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -57,7 +75,21 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 6:  
   Stop
 # Program:
+#include <stdio.h>
+#define PI 3.14
+
+int main()
+{
+    const int num = 100;
+
+    printf("Macro constant value = %.2f\n", PI);
+    printf("Constant variable value = %d\n", num);
+
+    return 0;
+}
 # Output:
+<img width="359" height="201" alt="Screenshot 2026-12-19 102923" src="https://github.com/user-attachments/assets/f9083a07-1981-4479-a60c-5d63f6c0b75c" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -81,7 +113,25 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 5:    
    Stop
 # Program:
+#include <stdio.h>
+
+int main()
+{
+    int a = 10;
+    float b = 25.5;
+    double c = 123.456789;
+    char d = 'A';
+
+    printf("Integer value = %d\n", a);
+    printf("Float value = %f\n", b);
+    printf("Double value = %lf\n", c);
+    printf("Character value = %c\n", d);
+
+    return 0;
+}
 # Output:
+<img width="374" height="215" alt="Screenshot 2026-12-19 103037" src="https://github.com/user-attachments/assets/e91a9d3d-4438-402c-9287-99cd26a0aa17" />
+
 # Result: 
 
 # 19AI304-Fundamentals-of-C-Programming-2025-Odd
@@ -120,7 +170,45 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 8:   
   Stop
 # Program:
+#include <stdio.h>
+
+int main()
+{
+    int a, b;
+
+    printf("Enter two integers: ");
+    scanf("%d %d", &a, &b);
+
+    // Arithmetic Operations
+    printf("\nArithmetic Operations\n");
+    printf("Addition = %d\n", a + b);
+    printf("Subtraction = %d\n", a - b);
+    printf("Multiplication = %d\n", a * b);
+
+    if (b != 0)
+    {
+        printf("Division = %d\n", a / b);
+        printf("Remainder = %d\n", a % b);
+    }
+    else
+    {
+        printf("Division and remainder not possible\n");
+    }
+
+    // Bitwise Operations
+    printf("\nBitwise Operations\n");
+    printf("AND = %d\n", a & b);
+    printf("OR = %d\n", a | b);
+    printf("XOR = %d\n", a ^ b);
+    printf("Left Shift = %d\n", a << 1);
+    printf("Right Shift = %d\n", a >> 1);
+    printf("NOT of first number = %d\n", ~a);
+
+    return 0;
+}
 # Output:
+<img width="431" height="419" alt="Screenshot 2026-12-19 103144" src="https://github.com/user-attachments/assets/082b78e5-c5fa-47fe-b2dc-d856186f0381" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
